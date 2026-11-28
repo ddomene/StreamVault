@@ -74,7 +74,7 @@ SEASONS_LIST_ADAPTER = TypeAdapter(List[SeasonItem])
 app = FastAPI(
     title="StreamVault - Gestor de Películas y Series",
     description="Plataforma local estilo streaming para gestionar tu lista de seguimiento",
-    version="1.1.0",
+    version="1.0.0",
 )
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
