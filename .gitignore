@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+env/
+
+# Datos locales del usuario y archivos subidos (excluidos del repo público)
+data/db.json
+data/*.tmp
+data/*.corrupt.*
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Variables de entorno y logs
+.env
+.env.local
+*.log
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="28" viewBox="0 0 108 28" role="img" aria-label="Español">
+  <title>Español</title>
+  <defs>
+    <clipPath id="flag-es">
+      <rect x="8" y="7" width="21" height="14" rx="2"/>
+    </clipPath>
+  </defs>
+  <rect width="108" height="28" rx="6" fill="#1E293B"/>
+  <rect x="0.5" y="0.5" width="107" height="27" rx="5.5" fill="none" stroke="#334155"/>
+  <g clip-path="url(#flag-es)">
+    <rect x="8" y="7" width="21" height="3.5" fill="#AA151B"/>
+    <rect x="8" y="10.5" width="21" height="7" fill="#F1BF00"/>
+    <rect x="8" y="17.5" width="21" height="3.5" fill="#AA151B"/>
+    <!-- Escudo estilizado de España -->
+    <rect x="13.8" y="12.2" width="2.8" height="3.6" rx="0.4" fill="#AA151B"/>
+    <rect x="15.2" y="12.2" width="1.4" height="1.8" fill="#F1BF00"/>
+    <rect x="13.8" y="14.0" width="1.4" height="1.8" fill="#F1BF00"/>
+    <rect x="14.2" y="11.2" width="2.0" height="0.9" rx="0.3" fill="#C60B1E"/>
+    <rect x="12.8" y="12.4" width="0.6" height="3.3" fill="#CBD5E1"/>
+    <rect x="17.0" y="12.4" width="0.6" height="3.3" fill="#CBD5E1"/>
+  </g>
+  <rect x="8" y="7" width="21" height="14" rx="2" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.6"/>
+  <text x="68" y="18.2" text-anchor="middle" fill="#F8FAFC" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11.5" font-weight="700">Español</text>
+</svg>
